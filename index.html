@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Libertad IA</title>
+
+<style>
+body{
+margin:0;
+font-family:Arial,sans-serif;
+background:#f4f6f9;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+.chat{
+width:380px;
+max-width:95%;
+height:650px;
+background:white;
+border-radius:20px;
+overflow:hidden;
+box-shadow:0 15px 40px rgba(0,0,0,.2);
+display:flex;
+flex-direction:column;
+}
+
+.header{
+background:#1e40af;
+color:white;
+padding:20px;
+}
+
+.header h2{
+margin:0;
+}
+
+.estado{
+font-size:14px;
+opacity:.9;
+}
+
+.mensajes{
+flex:1;
+padding:15px;
+overflow:auto;
+background:#f7f7f7;
+}
+
+.bot{
+background:white;
+padding:12px;
+border-radius:15px;
+margin-bottom:10px;
+width:85%;
+box-shadow:0 2px 5px rgba(0,0,0,.08);
+}
+
+.input{
+display:flex;
+padding:10px;
+background:white;
+}
+
+input{
+flex:1;
+padding:12px;
+border-radius:30px;
+border:1px solid #ccc;
+}
+
+button{
+margin-left:10px;
+padding:12px 18px;
+border:none;
+border-radius:30px;
+background:#1e40af;
+color:white;
+cursor:pointer;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="chat">
+
+<div class="header">
+<h2>🎓 Libertad IA</h2>
+<div class="estado">● En línea</div>
+</div>
+
+<div class="mensajes" id="chat">
+
+<div class="bot">
+👋 ¡Hola! Soy <b>Libertad IA</b>.
+
+Estoy aprendiendo toda la información del Colegio Libertad.
+
+Pronto podré responder preguntas sobre:
+
+✅ Matrícula
+
+✅ Pensiones
+
+✅ Horarios
+
+✅ SIADED
+
+✅ Documentos
+
+✅ Eventos
+
+Escríbeme una pregunta.
+</div>
+
+</div>
+
+<div class="input">
+<input placeholder="Escribe tu pregunta...">
+<button>➤</button>
+</div>
+
+</div>
+
+</body>
+  </html>
